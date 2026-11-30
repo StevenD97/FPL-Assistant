@@ -55,10 +55,12 @@
         "appearance_points": 2.0,
         "event": 13,
         "fixture_count": 1,
-        "flags": [],
+        "flags": [
+          "Tough fixture vs BRE (FDR 4)"
+        ],
         "opponents": [
           {
-            "difficulty": 3,
+            "difficulty": 4,
             "is_home": false,
             "team": "BRE"
           }
