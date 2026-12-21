@@ -67,7 +67,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "LEE"
               }
@@ -161,7 +161,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 3,
+                "difficulty": 2,
                 "is_home": false,
                 "team": "CRY"
               }
@@ -172,12 +172,10 @@
             "appearance_points": 2.0,
             "event": 11,
             "fixture_count": 1,
-            "flags": [
-              "Tough fixture vs MUN (FDR 4)"
-            ],
+            "flags": [],
             "opponents": [
               {
-                "difficulty": 4,
+                "difficulty": 2,
                 "is_home": true,
                 "team": "MUN"
               }
@@ -216,73 +214,6 @@
         "web_name": "Szoboszlai"
       },
       {
-        "average_predicted_points": 4.46,
-        "id": 165,
-        "player_photo": "https://resources.premierleague.com/premierleague25/photos/players/110x140/475168.png",
-        "position": "FWD",
-        "team_badge": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
-        "team_short": "CHE",
-        "trajectory": [
-          {
-            "appearance_points": 2.0,
-            "event": 10,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 3,
-                "is_home": false,
-                "team": "SUN"
-              }
-            ],
-            "predicted_points": 4.35
-          },
-          {
-            "appearance_points": 2.0,
-            "event": 11,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 2,
-                "is_home": true,
-                "team": "LEE"
-              }
-            ],
-            "predicted_points": 4.77
-          },
-          {
-            "appearance_points": 2.0,
-            "event": 12,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 3,
-                "is_home": false,
-                "team": "NFO"
-              }
-            ],
-            "predicted_points": 4.41
-          },
-          {
-            "appearance_points": 2.0,
-            "event": 13,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 3,
-                "is_home": true,
-                "team": "CRY"
-              }
-            ],
-            "predicted_points": 4.33
-          }
-        ],
-        "web_name": "Jo\u00e3o Pedro"
-      },
-      {
         "average_predicted_points": 4.32,
         "id": 8,
         "player_photo": "https://resources.premierleague.com/premierleague25/photos/players/110x140/466075.png",
@@ -297,7 +228,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "HUL"
               }
@@ -338,10 +269,12 @@
             "appearance_points": 2.0,
             "event": 13,
             "fixture_count": 1,
-            "flags": [],
+            "flags": [
+              "Tough fixture vs BRE (FDR 4)"
+            ],
             "opponents": [
               {
-                "difficulty": 3,
+                "difficulty": 4,
                 "is_home": false,
                 "team": "BRE"
               }
@@ -350,75 +283,6 @@
           }
         ],
         "web_name": "Calafiori"
-      },
-      {
-        "average_predicted_points": 4.26,
-        "id": 356,
-        "player_photo": "https://resources.premierleague.com/premierleague25/photos/players/110x140/97032.png",
-        "position": "DEF",
-        "team_badge": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-        "team_short": "LIV",
-        "trajectory": [
-          {
-            "appearance_points": 2.0,
-            "event": 10,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 3,
-                "is_home": false,
-                "team": "CRY"
-              }
-            ],
-            "predicted_points": 3.56
-          },
-          {
-            "appearance_points": 2.0,
-            "event": 11,
-            "fixture_count": 1,
-            "flags": [
-              "Tough fixture vs MUN (FDR 4)"
-            ],
-            "opponents": [
-              {
-                "difficulty": 4,
-                "is_home": true,
-                "team": "MUN"
-              }
-            ],
-            "predicted_points": 4.49
-          },
-          {
-            "appearance_points": 2.0,
-            "event": 12,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 3,
-                "is_home": false,
-                "team": "EVE"
-              }
-            ],
-            "predicted_points": 3.94
-          },
-          {
-            "appearance_points": 2.0,
-            "event": 13,
-            "fixture_count": 1,
-            "flags": [],
-            "opponents": [
-              {
-                "difficulty": 2,
-                "is_home": true,
-                "team": "SUN"
-              }
-            ],
-            "predicted_points": 5.04
-          }
-        ],
-        "web_name": "Virgil"
       },
       {
         "average_predicted_points": 4.0,
@@ -479,7 +343,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "LEE"
               }
@@ -518,7 +382,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": false,
                 "team": "HUL"
               }
@@ -532,7 +396,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "NEW"
               }
@@ -571,7 +435,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "HUL"
               }
@@ -612,10 +476,12 @@
             "appearance_points": 2.0,
             "event": 13,
             "fixture_count": 1,
-            "flags": [],
+            "flags": [
+              "Tough fixture vs BRE (FDR 4)"
+            ],
             "opponents": [
               {
-                "difficulty": 3,
+                "difficulty": 4,
                 "is_home": false,
                 "team": "BRE"
               }
@@ -624,6 +490,73 @@
           }
         ],
         "web_name": "Raya"
+      },
+      {
+        "average_predicted_points": 3.76,
+        "id": 165,
+        "player_photo": "https://resources.premierleague.com/premierleague25/photos/players/110x140/475168.png",
+        "position": "FWD",
+        "team_badge": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
+        "team_short": "CHE",
+        "trajectory": [
+          {
+            "appearance_points": 1.5,
+            "event": 10,
+            "fixture_count": 1,
+            "flags": [],
+            "opponents": [
+              {
+                "difficulty": 3,
+                "is_home": false,
+                "team": "SUN"
+              }
+            ],
+            "predicted_points": 3.64
+          },
+          {
+            "appearance_points": 1.5,
+            "event": 11,
+            "fixture_count": 1,
+            "flags": [],
+            "opponents": [
+              {
+                "difficulty": 3,
+                "is_home": true,
+                "team": "LEE"
+              }
+            ],
+            "predicted_points": 4.07
+          },
+          {
+            "appearance_points": 1.5,
+            "event": 12,
+            "fixture_count": 1,
+            "flags": [],
+            "opponents": [
+              {
+                "difficulty": 3,
+                "is_home": false,
+                "team": "NFO"
+              }
+            ],
+            "predicted_points": 3.71
+          },
+          {
+            "appearance_points": 1.5,
+            "event": 13,
+            "fixture_count": 1,
+            "flags": [],
+            "opponents": [
+              {
+                "difficulty": 2,
+                "is_home": true,
+                "team": "CRY"
+              }
+            ],
+            "predicted_points": 3.62
+          }
+        ],
+        "web_name": "Jo\u00e3o Pedro"
       },
       {
         "average_predicted_points": 3.73,
@@ -684,7 +617,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "LEE"
               }
@@ -723,7 +656,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "LEE"
               }
@@ -751,7 +684,7 @@
             "flags": [],
             "opponents": [
               {
-                "difficulty": 3,
+                "difficulty": 2,
                 "is_home": true,
                 "team": "CRY"
               }
@@ -934,7 +867,7 @@
             ],
             "opponents": [
               {
-                "difficulty": 2,
+                "difficulty": 3,
                 "is_home": true,
                 "team": "LEE"
               }
@@ -966,7 +899,7 @@
             ],
             "opponents": [
               {
-                "difficulty": 3,
+                "difficulty": 2,
                 "is_home": true,
                 "team": "CRY"
               }
@@ -975,6 +908,81 @@
           }
         ],
         "web_name": "Palmer"
+      },
+      {
+        "average_predicted_points": 1.3,
+        "id": 356,
+        "player_photo": "https://resources.premierleague.com/premierleague25/photos/players/110x140/97032.png",
+        "position": "DEF",
+        "team_badge": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
+        "team_short": "LIV",
+        "trajectory": [
+          {
+            "appearance_points": 0.5,
+            "event": 10,
+            "fixture_count": 1,
+            "flags": [
+              "Rotation risk - not a guaranteed starter"
+            ],
+            "opponents": [
+              {
+                "difficulty": 2,
+                "is_home": false,
+                "team": "CRY"
+              }
+            ],
+            "predicted_points": 1.1
+          },
+          {
+            "appearance_points": 0.5,
+            "event": 11,
+            "fixture_count": 1,
+            "flags": [
+              "Rotation risk - not a guaranteed starter"
+            ],
+            "opponents": [
+              {
+                "difficulty": 2,
+                "is_home": true,
+                "team": "MUN"
+              }
+            ],
+            "predicted_points": 1.38
+          },
+          {
+            "appearance_points": 0.5,
+            "event": 12,
+            "fixture_count": 1,
+            "flags": [
+              "Rotation risk - not a guaranteed starter"
+            ],
+            "opponents": [
+              {
+                "difficulty": 3,
+                "is_home": false,
+                "team": "EVE"
+              }
+            ],
+            "predicted_points": 1.22
+          },
+          {
+            "appearance_points": 0.5,
+            "event": 13,
+            "fixture_count": 1,
+            "flags": [
+              "Rotation risk - not a guaranteed starter"
+            ],
+            "opponents": [
+              {
+                "difficulty": 2,
+                "is_home": true,
+                "team": "SUN"
+              }
+            ],
+            "predicted_points": 1.49
+          }
+        ],
+        "web_name": "Virgil"
       },
       {
         "average_predicted_points": 0.49,
